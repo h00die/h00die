@@ -69,6 +69,8 @@ campaigns against whoever ships them.
 | Nov 26 | Auth root RCE | Foscam Cameras | | direct email | ![acknowledged](assets/progress_tenable-4034759.svg) |
 | Nov 30 |  | Chatwoot | | [GHSA-48hj-v8w8-ffwc](https://github.com/chatwoot/chatwoot/security/advisories/GHSA-48hj-v8w8-ffwc) | ![acknowledged](assets/progress_tenable-4034759.svg) |
 | Nov 30 |  | Chatwoot | | [GHSA-m5xw-6f46-wvxg](https://github.com/chatwoot/chatwoot/security/advisories/GHSA-m5xw-6f46-wvxg) | ![acknowledged](assets/progress_tenable-4034759.svg) |
+| Dec 5 | Auth root RCE | Foscam Cameras | | Direct Email |  ![submitted](assets/progress_adaptix-rce.svg) |
+| Dec 5 | Memory Corruption | Foscam Cameras | | Direct Email |  ![submitted](assets/progress_adaptix-rce.svg) |
 <!-- progress:end -->
 
 ---
